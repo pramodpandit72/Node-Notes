@@ -1,0 +1,24 @@
+{
+  "name": "unit_2",
+  "version": "1.0.0",
+  "main": "ca_sample.jsccc",
+  "type": "module",
+  "scripts": {
+    "start": "node ca_sample.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  },
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "cookie-parser": "^1.4.7",
+    "cookie-session": "^2.1.1",
+    "express": "^5.1.0",
+    "express-session": "^1.18.2",
+    "express-validator": "^7.3.0"
+  },
+  "description": ""
+}

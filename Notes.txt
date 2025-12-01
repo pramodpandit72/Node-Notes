@@ -1,0 +1,326 @@
+✅ 1. NPM Modules:-
+NPM modules are packages of reusable code that help 
+you add extra features to your Node.js project.
+
+
+Types of Modules
+A) Core Modules:-
+Modules that come built-in with Node.js. 
+You don’t need to install them.
+
+fs → work with files
+http → create server
+path → handle file paths
+os → computer system info
+events → event handling
+crypto → encryption
+url → URL parsing
+
+
+B) Local Modules:-
+Modules you create yourself in your project.
+
+
+C) Third-Party Modules:- 
+Modules created by others, available on NPM registry.
+You install them using npm install.
+
+
+✅ 2. EventEmitter:-
+EventEmitter is a feature that allows Node.js to work with events.
+You can emit an event and listen to it.
+
+
+✅ 3. Callbacks:-
+A callback is a function passed as an argument to another function, 
+and it runs after the main task is finished.
+
+📌 Why important?
+Node.js uses callbacks a lot for handling asynchronous tasks 
+like file reading, database calls, APIs, etc.
+
+
+✅ 1. fs (File System) Module:-
+
+The fs module lets you read, write, delete, and manage files/folders in Node.js.
+
+📌 Two types of methods:
+Synchronous → blocks code
+Asynchronous → non-blocking (preferred in Node.js)
+
+✅ 2. Working with JSON:- 
+
+JSON is a data format used to store and exchange data
+in the form of key-value pairs.
+
+📌 Used for:-
+APIs ,Saving user data 
+
+
+✅ 3. Stream Module (Streaming Data):-
+
+Streams allow you to read and write large data in small chunks 
+instead of loading all at once.
+
+📌 Useful for:-
+Reading big files
+Sending video/audio
+Handling live data
+
+
+✅ 4. Compressing & Decompressing Data with Zlib:-
+
+zlib module is used to compress (reduce size) and 
+decompress files.
+
+📌 Useful for:
+File backups
+Compressing logs
+Sending compressed data over network
+
+
+✅ 5. Promises:-
+
+Promise represents future value of an asynchronous operation.
+
+It can be:-
+Pending
+Resolved (Success)
+Rejected (Error)
+
+
+✅ async/await:-
+Async/await is a way to make JavaScript wait for an asynchronous task 
+(like reading a file or fetching data) before moving to the next line.
+It makes asynchronous code look simple and readable, 
+just like normal step-by-step code.
+
+Node.js does many tasks asynchronously like:-
+
+Reading files
+Calling APIs
+Talking to a database
+Waiting for a timer
+Fetching user data
+
+It avoids callback hell, reduces promise chaining, and 
+makes error handling easier.
+
+👉 Because JavaScript does not wait by itself.
+async/await tells JavaScript: “WAIT here until the work is done.”
+
+
+✅ HTTP Module:-
+The HTTP module in Node.js is a built-in module that allows you 
+to create an HTTP server and handle requests and responses.
+
+
+✅ Request Object (req):–
+
+The Request object contains all the information 
+sent by the client (browser) to the server.
+
+📌 It includes:-
+URL, HTTP method (GET, POST, etc.)
+
+
+✅ Response Object (res):-
+
+The Response object is used by the server 
+to send data back to the client.
+
+📌 You use it to:-
+Send text, Send JSON, Send status codes
+
+
+⭐ “The Request object contains data sent by the client, 
+and the Response object is used by the server to send 
+data back to the client.”
+
+
+✅ Routing:-
+Routing tells the server which page to show for which URL.
+
+
+✅ 1. Response Headers:-
+
+Response headers are small pieces of information the server sends 
+to the browser before sending the actual content.
+
+They tell the browser things like:
+What type of data is coming (HTML, JSON, image, etc.)
+Whether the request was successful
+Extra instructions (like cookies, caching, etc.)
+
+
+✅ 2. Status Codes:-
+
+Status codes tell the browser whether the 
+request was successful or failed.
+
+Examples:
+200 → OK (success)
+404 → Page not found
+500 → Server error
+
+
+✅ 2. GET and POST (Simple Definition)
+
+GET is used to fetch data from the server.
+
+Examples:-
+Visit a website
+Search something
+Get user data
+
+POST is used to send data to the server.
+
+Examples:-
+Login form
+Signup form
+Upload data
+
+
+✅ 3. bodyParser:-
+
+bodyParser is a middleware used to read data 
+sent by the client (POST request).
+
+✅ 4. express.Router:-
+
+express.Router is used to create multiple route files 
+and keep our project organized.
+
+✅ 5. express-validator:-
+
+express-validator is a library used to validate user input.
+It checks if the data sent by the user is correct or not.
+
+
+
+✔ Express:-
+“A framework that makes building servers in Node.js easier.”
+
+✔ GET
+“Used to fetch data.”
+
+✔ POST
+“Used to send data.”
+
+✔ bodyParser
+“A middleware that reads POST request data.”
+
+✔ express.Router
+“Used to organize routes into separate files.”
+
+✔ express-validator
+“Used to validate user inputs like email, password, etc.”
+
+
+
+✅ 1. cookie-parser:-
+
+cookie-parser is a middleware that helps the server 
+read cookies sent by the browser.
+
+✅ 2. cookie-session:-
+
+cookie-session stores session data in the browser’s cookie 
+(NOT on the server).
+
+✅ 3. express-session:-
+
+express-session stores session data on the server 
+(NOT in the cookie).
+
+
+📝 cookie-session vs express-session:-
+
+Feature	        cookie-session	       express-session
+Stores Data 	In browser cookie	   On server
+Security	    Less secure	           More secure
+Best For	    Small apps	           Login systems, large apps
+
+
+✅ 4. app.use():-
+
+app.use() is used to apply middleware.
+Middleware = code that runs before the actual route.
+
+📌 Used for
+bodyParser
+cookieParser
+express-session
+
+
+✅ 5. app.all():-
+
+app.all() runs for ALL HTTP methods (GET, POST, PUT, DELETE).
+
+It is used for:
+Logging
+Checking authentication
+Applying rules to all requests
+
+
+✔ cookie-parser
+“Reads cookies from the browser.”
+
+✔ cookie-session
+“Stores session data inside cookies.”
+
+✔ express-session
+“Stores session data on the server.”
+
+✔ app.use()
+“Used to apply middleware.”
+
+✔ app.all()
+“Used to run code for all HTTP methods.”
+
+
+✅ Middleware:-
+
+Middleware is a function in Express that runs between 
+the incoming request and the final response.
+
+Middleware is a function that runs before your route.
+It checks or modifies the request before sending the final response.
+
+✅ 1. Application-Level Middleware
+Middleware applied to the entire app using app.use()
+
+✅ 2. Router-Level Middleware
+Middleware applied only to routes inside express.Router().
+
+✅ 3. Built-In Middleware
+Middleware already included in Express.
+
+Examples:-
+express.json() → to read JSON body
+express.urlencoded() → to read form data
+express.static('public') → serve images, CSS, JS
+
+✅ 4. Third-Party Middleware
+Middleware installed from NPM.
+
+Examples:-
+body-parser
+cookie-parser
+morgan (logger)
+cors
+
+✅ 5. Error-Handling Middleware
+Special middleware that handles errors.
+
+✅ 6. Built-in Express Static Middleware
+Used to serve static files like:-
+HTML, CSS, Images
+
+✅ What is JWT?
+
+JWT (JSON Web Token) is a secure string used to verify the identity of a user after login.
+It acts like an ID card for the user.
+
+“JWT is a token-based authentication method where the server gives a token
+after login, and the user sends that token to access protected routes.”

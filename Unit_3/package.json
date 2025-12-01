@@ -1,0 +1,22 @@
+{
+  "name": "unit_3",
+  "version": "1.0.0",
+  "main": "chat.js",
+  "type": "module",
+  "scripts": {
+    "start": "node chat.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "body-parser": "^2.2.1",
+    "cookie-session": "^2.1.1",
+    "express": "^5.1.0",
+    "express-session": "^1.18.2",
+    "socket.io": "^4.8.1",
+    "ws": "^8.18.3"
+  },
+  "devDependencies": {},
+  "description": ""
+}
