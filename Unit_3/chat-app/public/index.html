@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat Server</title>
+</head>
+<body class="bg-black h-screen text-white p-4">
+    
+    <h1 class="text-2xl mb-4">Socket.io Chat Application</h1>
+
+    <div id="message" class="h-[70vh] overflow-y-auto bg-gray-800 p-3 rounded mb-3"></div>
+
+    <input id="msg" 
+           class="p-2 text-black rounded w-3/4 bg-gray-100 border-white border"
+           placeholder="Type Something...">
+
+    <button id="send" 
+            class="p-2 bg-blue-500 rounded text-white cursor-pointer">
+        Send
+    </button>
+
+    <script src="/socket.io/socket.io.js"></script>
+
+    <script>
+        const socket = io();
+        const msgBox = document.getElementById("msg");
+        const messageDiv = document.getElementById("message");
+        const sendBtn = document.getElementById("send");
+
+        // Send message to server
+        sendBtn.onclick = () => {
+            const text = msgBox.value;
+            //if (text.trim() === "") return;
+
+            socket.emit("chatMessage", text);
+            msgBox.value = "";
+        };
+
+        // Receive message from server
+        socket.on("chatMessage", (data) => {
+            const p = document.createElement("p");
+            p.textContent = data.user + ": " + data.text;
+
+            messageDiv.appendChild(p);
+            messageDiv.scrollTop = messageDiv.scrollHeight;
+        });
+    </script>
+
+</body>
+</html>
